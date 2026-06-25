@@ -85,5 +85,6 @@ npm install dotenv
 
                                 *** NOW THIS PROJECT IS PRODUCTION READY ***
 
+For intial deployment i'm using render .
 
 
